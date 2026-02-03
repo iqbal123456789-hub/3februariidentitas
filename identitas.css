@@ -1,0 +1,67 @@
+body {
+   background: linear-gradient(to left, #cd4f30, #feb47b);
+   font-family: 'Courier New', 'Courier', monospace;
+   font-size: 16px;
+}
+#title {
+    text-align: center;
+    font-size: 70px;
+}
+h1 {
+    font-family: "Times New Roman", serif;
+    color: rgb(98, 43, 3);
+}
+.intro {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 40px;
+    color: rgb(98, 43, 3);
+}
+/* Kotak utama */
+.box {
+    width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* List identitas */
+.identity {
+    list-style: inside;
+    padding: 0;
+}
+
+.identity li {
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Bagian cita-cita */
+.content {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+}
+
+/* Warna tambahan */
+.red {
+    color: red;
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+.brown {
+    color: brown;
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+.yellow {
+    color: goldenrod;
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+p {
+    font-family: Verdana, sans-serif;
+}
